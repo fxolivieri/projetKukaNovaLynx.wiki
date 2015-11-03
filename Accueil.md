@@ -1,1 +1,0 @@
-Ici vous aurez les différentes descriptions des méthodes utilisées pour le projet
